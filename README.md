@@ -49,7 +49,7 @@ Nesta fase inicial, estou focada em:
 
 Este repositório alimenta uma página web moderna que apresenta meu progresso.
 
-**Acesse aqui**: [https://geovanna.github.io/PortfolioHUB](https://geovanna.github.io/PortfolioHUB)
+**Acesse aqui**: [https://geovanna.github.io/PortfolioHUB](https://nanaassss.github.io/PortfolioHUB/)
 
 ---
 
