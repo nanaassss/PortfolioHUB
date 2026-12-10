@@ -1,8 +1,8 @@
-# GitHub Pages Configuration
+# GitHub Pages / Deployment Configuration
 title: PortfolioHUB
-description: Portfólio Profissional de Geovanna - Desenvolvedora Full-Stack
-author: Geovanna
-email: geovanna@email.com
+description: Portfólio Acadêmico e Técnico de Geovanna Gabrielle - Análise e Desenvolvimento de Sistemas
+author: Geovanna Gabrielle Dantas Carvalho
+email: geovannagabrielle191@gmail.com
 
 # Build settings
 markdown: kramdown
@@ -21,12 +21,12 @@ exclude:
   - package-lock.json
 
 # URL settings
-url: "https://geovanna.github.io"
-baseurl: "/PortfolioHUB"
+url: "https://portfolio-hub-tau.vercel.app"
+baseurl: ""
 
 # Social
-github_username: geovanna
-linkedin_username: geovanna
+github_username: nanaassss
+linkedin_username: geovanna-gabrielle-dantas-carvalho-29aa193b0
 
 # Plugins
 plugins:

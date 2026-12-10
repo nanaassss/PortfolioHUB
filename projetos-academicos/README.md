@@ -1,33 +1,12 @@
 # 📚 Projetos e Atividades Acadêmicas
 
-Este diretório contém os exercícios e estudos realizados durante as disciplinas do 1º semestre de ADS.
+Repositório de projetos e práticas desenvolvidas ao longo do **1º e 2º semestres** de Análise e Desenvolvimento de Sistemas (ADS).
 
----
+## 🚀 Projetos Publicados em Repositórios Próprios
 
-## 📋 Disciplinas e Atividades
+- **MudEstoque** ([nanaassss/MudEstoque](https://github.com/nanaassss/MudEstoque)) — Sistema de gestão de estoque em **C# / .NET 10, Blazor Server, MudBlazor, EF Core e SQL Server**.
+- **A Última Vaga — Banco de Dados II** ([nanaassss/BD-2-PROJETO-FINAL](https://github.com/nanaassss/BD-2-PROJETO-FINAL)) — Controle de concorrência (`SELECT ... FOR UPDATE`), isolamento transacional, controle de acesso por roles e backup/restore no **PostgreSQL 16+**.
+- **Web API — Exemplos POO** ([nanaassss/WebApiExemplosPOOESW](https://github.com/nanaassss/WebApiExemplosPOOESW)) — API REST em **C# / .NET 10** com Swagger/OpenAPI demonstrando encapsulamento, herança e polimorfismo.
+- **Clube do Livro — Bootcamp II** ([nanaassss/bootcamp2-projeto-final](https://github.com/nanaassss/bootcamp2-projeto-final)) — Aplicação colaborativa em **Node.js / Express** com integração à API Open Library, testes automatizados (Jest), CI e Docker.
 
-### 💻 Introdução à Computação
-- **Conteúdo**: Arquitetura de computadores, sistemas numéricos e fundamentos.
-- **Atividades**: Exercícios de conversão de bases e estudos sobre hardware.
-
-### ⚙️ Engenharia de Software
-- **Conteúdo**: Introdução ao ciclo de vida de desenvolvimento e requisitos.
-- **Atividades**: Documentação básica de ideias de software e fluxos de processos.
-
-### 🧠 Lógica de Programação
-- **Conteúdo**: Algoritmos, variáveis, condicionais e laços de repetição.
-- **Atividades**: Pequenos scripts e algoritmos para resolução de problemas matemáticos e lógicos.
-
-### 🗄️ Banco de Dados
-- **Conteúdo**: Conceitos de bancos de dados relacionais e modelagem.
-- **Atividades**: Diagramas Entidade-Relacionamento (DER) básicos e conceitos de tabelas.
-
----
-
-## 🎯 Foco do Semestre
-
-O foco principal deste semestre é construir a base teórica e lógica necessária para o desenvolvimento de sistemas complexos no futuro.
-
----
-
-**Última atualização**: Maio de 2026
+**Última atualização:** Dezembro de 2026
