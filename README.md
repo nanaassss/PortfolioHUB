@@ -1,65 +1,33 @@
-# PortfolioHUB - Geovanna
+# PortfolioHUB — Geovanna Gabrielle
 
-## 🎯 Objetivo
+Portfólio acadêmico e técnico desenvolvido para documentar minha evolução no curso de **Análise e Desenvolvimento de Sistemas (ADS)** — atualizado com a conclusão do **2º Semestre** e meus projetos reais publicados no GitHub.
 
-Bem-vindo ao **PortfolioHUB**! Este é o meu portfólio inicial como estudante de **Análise e Desenvolvimento de Sistemas** (1º Semestre).
-
-O objetivo deste repositório é documentar minha evolução acadêmica e os conhecimentos fundamentais que estou adquirindo nas disciplinas base da computação.
+🌐 **Acesse online:** [portfolio-hub-tau.vercel.app](https://portfolio-hub-tau.vercel.app/)
 
 ---
 
-## 📁 Estrutura Acadêmica
+## 🚀 Projetos em Destaque
 
-O repositório está organizado de acordo com as disciplinas que estou cursando:
-
-### 1. 💻 Introdução à Computação
-- Fundamentos de hardware e software
-- História da computação e sistemas operacionais
-- Representação de dados (binário, hexadecimal)
-
-### 2. ⚙️ Engenharia de Software
-- Conceitos de ciclo de vida de software
-- Processos e metodologias iniciais
-- Qualidade e requisitos básicos
-
-### 3. 🧠 Lógica de Programação
-- Construção de algoritmos
-- Estruturas de controle e repetição
-- Práticas iniciais com linguagens de ensino
-
-### 4. 🗄️ Banco de Dados
-- Conceitos de dados e informações
-- Modelagem conceitual básica
-- Introdução aos sistemas gerenciadores
+| Projeto | Stack Principal | Descrição | Repositório |
+|---|---|---|---|
+| **MudEstoque** | C#, .NET 10, Blazor, MudBlazor, EF Core, SQL Server | Sistema de gestão de estoque em camadas (Produtos, Categorias, Fornecedores e Movimentações). | [nanaassss/MudEstoque](https://github.com/nanaassss/MudEstoque) |
+| **Clube do Livro (Bootcamp II)** | Node.js, Express, Jest CI, Docker, Supabase | Aplicação web colaborativa com busca na Open Library, testes automatizados e pipeline CI. | [nanaassss/bootcamp2-projeto-final](https://github.com/nanaassss/bootcamp2-projeto-final) |
+| **A Última Vaga (BD II)** | PostgreSQL 16+, PL/pgSQL, ACID | Controle de concorrência com `SELECT ... FOR UPDATE`, roles de acesso e backup/restore. | [nanaassss/BD-2-PROJETO-FINAL](https://github.com/nanaassss/BD-2-PROJETO-FINAL) |
+| **Web API — Exemplos POO** | C#, .NET 10, Swagger/OpenAPI | API REST demonstrando encapsulamento, herança e polimorfismo na prática. | [nanaassss/WebApiExemplosPOOESW](https://github.com/nanaassss/WebApiExemplosPOOESW) |
+| **ARCH — Museu Digital** | HTML5, CSS3, JavaScript ES6+ | Museu digital de arquitetura integrado às APIs Wikidata, Wikimedia Commons, Unsplash e Getty. | [nanaassss/ARCH](https://github.com/nanaassss/ARCH) |
+| **Maré Viva** | HTML5, CSS3, JavaScript, Node.js | Catálogo de biodiversidade marinha integrado à API MediaWiki da Wikipédia. | [nanaassss/Mare-Viva](https://github.com/nanaassss/Mare-Viva) |
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## 📚 Jornada Acadêmica (ADS)
 
-Nesta fase inicial, estou focada em:
-
-- **Lógica**: Algoritmos e Fluxogramas
-- **Web**: HTML5 e CSS3 (Cursos complementares)
-- **Ferramentas**: Git, GitHub, VS Code
-- **Bancos de Dados**: Modelagem de Dados
+- **2º Semestre (Concluído — Dezembro/2026):** Programação Orientada a Objetos (C#/.NET), Banco de Dados II (PostgreSQL, concorrência, isolamento e DBA), Desenvolvimento Web & APIs, Engenharia e Projeto de Sistemas.
+- **1º Semestre (Concluído):** Lógica de Programação, Banco de Dados I (DER), Engenharia de Software e Introdução à Computação.
 
 ---
 
-## 🌐 Portfólio Web
+## 📫 Contato
 
-Este repositório alimenta uma página web moderna que apresenta meu progresso.
-
-**Acesse aqui**: [https://geovanna.github.io/PortfolioHUB](https://geovanna.github.io/PortfolioHUB)
-
----
-
-## 📧 Contato
-
-- **GitHub**: [github.com/geovanna](https://github.com/geovanna)
-- **LinkedIn**: [linkedin.com/in/geovanna](https://linkedin.com/in/geovanna)
-- **Email**: geovanna@email.com
-
----
-
-**Versão**: 1.0 (Refinada - 1º Semestre)
-**Última atualização**: Maio de 2026
+- **GitHub:** [github.com/nanaassss](https://github.com/nanaassss)
+- **LinkedIn:** [Geovanna Gabrielle Dantas Carvalho](https://www.linkedin.com/in/geovanna-gabrielle-dantas-carvalho-29aa193b0)
+- **E-mail:** geovannagabrielle191@gmail.com

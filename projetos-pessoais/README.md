@@ -1,26 +1,9 @@
-# 💡 Cursos e Práticas Pessoais
+# 💡 Projetos Pessoais & Explorações Front-End
 
-Atividades desenvolvidas por fora da faculdade para complementar meu aprendizado técnico.
+Projetos desenvolvidos para praticar interfaces responsivas, consumo de APIs públicas e arquitetura web.
 
----
+- **ARCH — Museu Digital de Arquitetura** ([nanaassss/ARCH](https://github.com/nanaassss/ARCH)) — Plataforma editorial em **HTML5, CSS3 e JavaScript ES6+** integrada às APIs **Wikidata, Wikimedia Commons, Unsplash e Getty Vocabularies**, com acervo pessoal em `localStorage` e exportação JSON/PDF.
+- **Maré Viva** ([nanaassss/Mare-Viva](https://github.com/nanaassss/Mare-Viva)) — Catálogo responsivo de biodiversidade marinha integrado à **API MediaWiki da Wikipédia**, com busca, filtros por grupo e servidor **Node.js** sem dependências.
+- **PortfolioHUB (v2.1)** — Este portfólio, reunindo minha evolução acadêmica e projetos publicados.
 
-## 📋 Atividades Complementares
-
-### 🌐 Desenvolvimento Web (Básico)
-- **HTML5**: Estruturação de páginas simples.
-- **CSS3**: Estilização básica e uso de cores.
-- **Status**: Praticando a criação deste portfólio.
-
-### 🚀 Ferramentas de Desenvolvedor
-- **Git/GitHub**: Versionamento deste repositório.
-- **VS Code**: Configuração e uso do editor de código.
-
----
-
-## 🎯 Objetivo
-
-Ganhar autonomia no uso de ferramentas que serão essenciais ao longo de toda a minha carreira como desenvolvedora.
-
----
-
-**Última atualização**: Maio de 2026
+**Última atualização:** Dezembro de 2026
